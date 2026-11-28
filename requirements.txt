@@ -1,0 +1,4 @@
+# GaugeGrove itself is standard-library only: nothing to install to run it.
+# pytest is the only dependency, declared because it runs this project's test
+# suite (`python3 -m pytest`). Pinned to a real released version.
+pytest==8.3.3

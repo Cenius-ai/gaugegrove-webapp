@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaugegrove"
+version = "1.0.0"
+description = "Knit swatch tension recorder, yarn stash yardage ledger and pattern size calculator from gauge."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "GaugeGrove" }]
+keywords = ["knitting", "gauge", "swatch", "yarn", "cli"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==8.3.3"]
+
+[project.scripts]
+gaugegrove = "gaugegrove:main"
+
+[tool.setuptools]
+py-modules = ["gaugegrove"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

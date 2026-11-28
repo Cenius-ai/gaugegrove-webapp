@@ -1,0 +1,21 @@
+# Byte-compiled / packaging output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Demo output (regenerate with: bash demo.sh)
+demo-data/
+
+# Local stores and env files
+.gaugegrove.json
+.env
+.venv/
+venv/
